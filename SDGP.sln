@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SDGP", "SDGP\SDGP.csproj", "{C6E296F8-9CC0-41D6-8A3C-BBEB41A02AA2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C6E296F8-9CC0-41D6-8A3C-BBEB41A02AA2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6E296F8-9CC0-41D6-8A3C-BBEB41A02AA2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6E296F8-9CC0-41D6-8A3C-BBEB41A02AA2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6E296F8-9CC0-41D6-8A3C-BBEB41A02AA2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {36365795-49BC-41CA-9ECF-64CB17A925F2}
+	EndGlobalSection
+EndGlobal
